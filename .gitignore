@@ -1,0 +1,5 @@
+__pycache__
+client_secrets.json
+check_nltk.py
+download_nltk_data.py
+app_local.py
